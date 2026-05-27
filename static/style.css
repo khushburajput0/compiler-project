@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Consolas, monospace;
+    background: #1e1e1e;
+    color: #d4d4d4;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #111;
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+    border-bottom: 2px solid #333;
+}
+
+/* MAIN LAYOUT */
+.main {
+    display: flex;
+    height: calc(100vh - 100px);
+}
+
+/* EDITOR */
+.editor-section {
+    width: 50%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.editor-header {
+    background: #252526;
+    padding: 8px;
+    border: 1px solid #333;
+}
+
+textarea {
+    flex: 1;
+    background: #1e1e1e;
+    color: #00ffcc;
+    border: 1px solid #333;
+    padding: 10px;
+    font-size: 14px;
+    resize: none;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    margin-right: 10px;
+    background: #0e639c;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1177bb;
+}
+
+/* OUTPUT */
+.output-section {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel {
+    flex: 1;
+    border: 1px solid #333;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header {
+    background: #252526;
+    padding: 5px;
+    border-bottom: 1px solid #333;
+}
+
+pre {
+    flex: 1;
+    padding: 10px;
+    overflow: auto;
+    background: #1e1e1e;
+}
+
+/* FOOTER */
+.footer {
+    background: #111;
+    padding: 10px;
+    text-align: center;
+    border-top: 2px solid #333;
+}
